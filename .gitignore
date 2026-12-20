@@ -1,3 +1,4 @@
 node_modules/
 .env
 /materiais
+2_bimestre/**/*.js
