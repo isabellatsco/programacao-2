@@ -1,36 +1,10 @@
 # programacao-2
 
-| Avaliação | Tema | Onde |
-|---|---|---|
-| AV2 | Introdução ao Express (site estático) | `apps/web/src/modules/av2` · `/av2` |
-| AV3 | Web API REST com dados em memória | `apps/api/src/modules/{produtos,fornecedores}` · `/av3`, `/api` |
-| AV3.1 | Front-end com EJS consumindo a API | em andamento |
-| AV4 | Cliente de console (axios + readline-sync) | em andamento |
-| AV5 | API com PostgreSQL e JWT | em andamento |
+Atividades práticas da disciplina de Programação 2
 
-O estado entregue de cada atividade fica marcado com uma tag `entrega-apN`.
+## Atividades
 
-## Estrutura
-
-```
-apps/
-  api/   API REST (Express), um módulo por recurso:
-         modules/<recurso>/  model → repository → service → controller → routes
-  web/   Site (Express + EJS), um módulo por atividade
-```
-
-## Como rodar
-
-Requer Node.js 22 ou superior.
-
-```bash
-cd apps/api && npm install && npm run dev   # http://localhost:3000/api
-cd apps/web && npm install && npm run dev   # http://localhost:3001
-```
-
-Cada app lê um `.env` opcional; veja o `.env.example` de cada um.
-
-### Versões separadas por atividade
+### 1º bimestre (JavaScript)
 
 | Atividade | Como rodar | URL |
 |---|---|---|
@@ -42,9 +16,20 @@ Cada app lê um `.env` opcional; veja o `.env.example` de cada um.
 
 > ap3.1 e ap4 consomem a ap3, então ela precisa estar rodando antes!
 
+### 2º bimestre (TypeScript)
+
+| Atividade | Como rodar | URL |
+|---|---|---|
+| ap1.1) primeiro programa em TypeScript | `cd 2_bimestre/ap1.1 && npm install && npm run build && npm start` | — (console) |
+| ap1.2) web API de clientes com Express | `cd 2_bimestre/ap1.2 && npm install && npm run dev` | http://localhost:3000 |
+
+## Requisitos
+- Node.js 22^
+- Docker (banco da ap5)
+
 ## Diferenças em relação aos tutoriais
 
-A API segue convenções REST um pouco diferentes dos exemplos dos PDFs:
+As APIs seguem convenções REST um pouco diferentes dos exemplos dos PDFs (aps do 1º bimestre):
 
 - todas as rotas ficam sob o prefixo `/api` (ex.: `/api/produtos`);
 - `POST` responde `201` com o registro criado, `PUT` responde `200` com o registro alterado e `DELETE` responde `204` sem corpo;
