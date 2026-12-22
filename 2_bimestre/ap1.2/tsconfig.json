@@ -1,0 +1,20 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // File Layout
+    "rootDir": "./srcts/",
+    "outDir": "./outjs",
+
+    // Environment Settings
+    "target": "es6",
+    "module": "commonjs",
+    "types": ["node"],
+
+    // Recommended Options
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["srcts"]
+}
